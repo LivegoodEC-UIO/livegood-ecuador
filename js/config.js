@@ -31,6 +31,12 @@ const CONFIG = {
     email: "tormenta0210@hotmail.com",
     ciudad: "Quito, Ecuador"
   },
+  
+  // Google Forms - Configuración
+  googleForms: {
+    enabled: true,
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScVaUv_vJcMDDwevc57VeRkaIUZYlFaXwet59Bfv3SWxCx9aw/viewform"
+  },
 
   // Diseño - Colores
   colores: {
